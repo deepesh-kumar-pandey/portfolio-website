@@ -6,6 +6,8 @@ A personal engineering portfolio built with Next.js, React, and TypeScript. It s
 
 **Repository:** [portfolio-website](https://github.com/deepesh-kumar-pandey/portfolio-website)
 
+**Live website:** [portfolio-website-sage-three-58.vercel.app](https://portfolio-website-sage-three-58.vercel.app/)
+
 ---
 
 ## Overview
